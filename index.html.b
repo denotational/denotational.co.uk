@@ -257,13 +257,28 @@ interests<a name="interests"></a></h3>
 href="talks-and-publications.html#publications">abstracts</a>)<a name="pubs"></a></h3>
 <ul>
 <li><p><a
+href="publications/publications/wang-et-al-ho-causal-prob-prog.pdf">From
+structural causal models to higher order causal probabilistic
+programming</a>, <a href="">POPL’27</a>.</p>
+<p>Theo Wang, Dario Stein, Michael Lee, Eli Bingham, John Feser, Ohad
+Kammar, Sam Staton, and Jeremy Yallop. Theo Wang, Dario Stein, Michael
+Lee, Eli Bingham, John Feser, Ohad Kammar, Sam Staton, and Jeremy
+Yallop. 2027. From Structural Causal Models to Higher Order Causal
+Probabilistic Programming: Contextual Equivalences, Graded Monads, and
+Functor Categories. Proc. ACM Program. Lang. 11, POPL, Article 68
+(January 2027), 42 pages. https://doi.org/10.1145/3871770, <a
+href="https://doi.org/10.1145/3871770">DOI:
+10.1145/3871770</a>.</p></li>
+<li><p><a
 href="publications/kammar-pretnar-mathematical-foundations-for-symmetric-programming-and-reasoning.pdf">Mathematical
 foundations for symmetric programming and reasoning</a>, <a
 href="">POPL’27</a>.</p>
 <p>Ohad Kammar and Matija Pretnar. Ohad Kammar and Matija Pretnar. 2027.
 Mathematical foundations for symmetric programming and reasoning:
 eliminating symmetric cases with group actions. Proc. ACM Program. Lang.
-10, POPL, Article 216 (November 2027), 61 pages..</p></li>
+10, POPL, Article 216 (November 2027), 61 pages., <a
+href="https://doi.org/10.1145/3871728">DOI:
+10.1145/3871728</a>.</p></li>
 <li><p><a
 href="publications/ahman-kammar-moegelberg-convenient-fibration.pdf">A
 convenient fibration for dependently-typed probability theory</a>, <a

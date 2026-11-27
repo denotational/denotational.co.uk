@@ -15,12 +15,53 @@ effects, effect type systems, type and effect systems, types, effects, effect ty
 <ul>
 <li><h4>
 <a
+href="publications/publications/wang-et-al-ho-causal-prob-prog.pdf">From
+structural causal models to higher order causal probabilistic
+programming</a>
+</h4>
+Theo Wang, Dario Stein, Michael Lee, Eli Bingham, John Feser, Ohad
+Kammar, Sam Staton, and Jeremy Yallop. <BR><BR> Appears in the <a
+href="">Proceedings of the ACM in Programming Languages Issue POPL
+2027</a>, 2026, <a href="https://doi.org/10.1145/3871770">DOI:
+10.1145/3871770</a>.</li>
+</ul>
+<blockquote>
+<p>“Causal Inference is the statistical discipline that seeks to give
+quantitative answers to questions beyond Bayesian conditioning (rung 1),
+about causal relationships (rung 2,
+<code>does smoking cause cancer?') and counterfactuals (rung 3,</code>had
+I not smoked, what is the probability that I would not have got
+cancer?’). Pearl answers such questions by syntactic surgeries on
+structural causal models (SCMs), which refine Bayesian networks with
+explicit deterministic mechanisms and exogenous noise. Causal
+probabilistic programming seeks to make these surgery operations
+first-class on expressive probabilistic programs, but existing systems
+often rely on non-standard evaluation strategies, lack denotational and
+equational foundations, and only informally relate to Pearl’s original
+definitions. In this paper, we give a novel semantic account of causal
+modelling that generalises to higher order. In analogy to Pearl’s three
+rungs of causality, we develop a hierarchy of three first-order
+probabilistic programming languages, and describe causal operations as
+program transformations between them. We also develop an equivalent
+denotational description where interventions are tracked using grading,
+and counterfactuals using vectorisation. Our semantic framework
+conservatively generalises structural causal models: each structural
+causal model can be compiled into a program, preserving causal
+operations. Moreover, thanks to the denotational semantics, our
+framework naturally extends to a higher-order causal language, where a
+rich class of higher-order and cross-world interventions becomes
+expressible as ordinary functional programming abstractions.”</p>
+</blockquote>
+<ul>
+<li><h4>
+<a
 href="publications/kammar-pretnar-mathematical-foundations-for-symmetric-programming-and-reasoning.pdf">Mathematical
 foundations for symmetric programming and reasoning</a>
 </h4>
 Ohad Kammar and Matija Pretnar. <BR><BR> Appears in the <a
 href="">Proceedings of the ACM in Programming Languages Issue POPL
-2027</a>, 2026.</li>
+2027</a>, 2026, <a href="https://doi.org/10.1145/3871728">DOI:
+10.1145/3871728</a>.</li>
 </ul>
 <blockquote>
 <p>“We develop a mathematical abstraction for uniformly exploiting
