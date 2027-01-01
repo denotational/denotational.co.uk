@@ -10,11 +10,9 @@ effects, effect type systems, type and effect systems, types, effects, effect ty
 </HEAD>
 
 <h1 id="office-hours">Office Hours</h1>
-<ul>
-<li><p>Semester 2 (Winter 2026/27)</p>
+<h2 id="semester-2-winter-202627">Semester 2 (Winter 2026/27)</h2>
 <p>Tuesdays, 10:45–12:45</p>
-<p>Office IF 3.47 Informatics Forum 10 Crichton Street</p></li>
-</ul>
+<p>Office IF 3.47 Informatics Forum 10 Crichton Street</p>
 <p>I offer weekly office hours when you can ask questions and discuss
 the material one-on-one.</p>
 <p>You can just drop in for up to 30 minutes, or drop me an email if you
