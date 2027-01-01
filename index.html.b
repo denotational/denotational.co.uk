@@ -266,7 +266,7 @@ Lee, Eli Bingham, John Feser, Ohad Kammar, Sam Staton, and Jeremy
 Yallop. 2027. From Structural Causal Models to Higher Order Causal
 Probabilistic Programming: Contextual Equivalences, Graded Monads, and
 Functor Categories. Proc. ACM Program. Lang. 11, POPL, Article 68
-(January 2027), 42 pages. https://doi.org/10.1145/3871770, <a
+(January 2027), 42 pages., <a
 href="https://doi.org/10.1145/3871770">DOI:
 10.1145/3871770</a>.</p></li>
 <li><p><a
@@ -601,6 +601,10 @@ interests.</p>
 <p>See my <a href="teaching/index.html">teaching</a> page for more
 information about:</p>
 <ul>
+<li><a href="teaching/office-hours.html">Office hours</a></li>
+<li>Undergraduate-level/MSc-level course <a
+href="https://homepages.inf.ed.ac.uk/rvangla/TPLS/">topics in
+programming languages and semantics</a>.</li>
 <li>Undergraduate-level course <a
 href="../tdpm-anu-lss-2023">type-driven probabilistic modelling</a>
 (under development);</li>
