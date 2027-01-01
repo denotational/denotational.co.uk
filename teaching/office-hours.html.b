@@ -18,6 +18,6 @@ effects, effect type systems, type and effect systems, types, effects, effect ty
 </ul>
 <p>I offer weekly office hours when you can ask questions and discuss
 academic material and topics one-on-one.</p>
-<p>You can just drop in for up to 30 minutes, or drop me an email if you
-want to schedule a separate meeting. My calendar outline is available <a
-href="../calendar.html">here</a>.</p>
+<p>You can spontaneously drop in for up to 30 minutes, or email me if
+you want to schedule a separate meeting. My calendar outline is
+available <a href="../calendar.html">here</a>.</p>
