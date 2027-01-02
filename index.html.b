@@ -282,7 +282,9 @@ href="https://doi.org/10.1145/3871770">DOI:
 <li><p><a
 href="publications/kammar-pretnar-mathematical-foundations-for-symmetric-programming-and-reasoning.pdf">Mathematical
 foundations for symmetric programming and reasoning</a>, <a
-href="">POPL’27</a>.</p>
+href="">POPL’27</a>, awarded <a
+href="https://popl27.sigplan.org/details/POPL-2027-popl-research-papers/26/Mathematical-foundations-for-symmetric-programming-and-reasoning-eliminating-symmetr"><strong>Distinguished
+Paper</strong></a>.</p>
 <p>Ohad Kammar and Matija Pretnar. Ohad Kammar and Matija Pretnar. 2027.
 Mathematical foundations for symmetric programming and reasoning:
 eliminating symmetric cases with group actions. Proc. ACM Program. Lang.
